@@ -1,0 +1,16 @@
+services:
+  mariadb:
+    image: mariadb:11.8
+    restart: always
+    volumes:
+      - mariadb-data:/var/lib/mysql
+    ports:
+      - "3321:3306"
+    environment:
+      MYSQL_DATABASE: localexam
+      MYSQL_USER: root
+      MYSQL_PASSWORD: test12345
+      MYSQL_ROOT_PASSWORD: test12345
+
+volumes:
+  mariadb-data:
